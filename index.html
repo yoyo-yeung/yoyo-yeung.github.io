@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Yoyo Yeung, software engineer with 5+ years of experience in production generative AI, backend services and cloud-native full-stack development.">
+  <meta name="description" content="Yoyo Yeung, backend-focused software engineer with 5+ years of experience building APIs, database-driven applications, cloud services and production AI features.">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Yoyo Yeung | Software Engineer">
-  <meta property="og:description" content="5+ years of experience in production AI, scalable backend services and cloud-native applications.">
+  <meta property="og:description" content="Backend and full-stack software engineering, database-driven applications, cloud infrastructure, AI integration and automated testing research.">
   <meta property="og:url" content="https://yoyo-yeung.github.io/">
   <meta name="twitter:card" content="summary">
   <link rel="canonical" href="https://yoyo-yeung.github.io/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <title>Yoyo Yeung | Software Engineer &amp; Backend Developer</title>
-  <link rel="stylesheet" href="css/main.css">
   <script src="js/main.js"></script>
+  <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -37,13 +37,13 @@
     </div>
   </header>
 
-  <main id="main" class="container">
+  <main id="main" tabindex="-1" class="container">
     <section id="home" class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow">Software engineering portfolio</p>
         <h1 id="hero-title">Yoyo Yeung<span class="accent">.</span></h1>
         <p class="hero-role">Software Engineer / Backend Developer</p>
-        <p class="hero-intro">I have 5+ years of professional experience building production generative AI products, scalable backend services and cloud-native applications, with a focus on reliable software and practical engineering.</p>
+        <p class="hero-intro">I’m a backend-focused software engineer with 5+ years of professional experience. I build REST and GraphQL APIs, database-driven applications and production AI features, with experience in AWS infrastructure and CI/CD. My MPhil research in automated testing informs how I approach software reliability.</p>
         <div class="hero-actions">
           <a class="button primary" href="#projects">View projects <span aria-hidden="true">↓</span></a>
           <a class="button secondary" href="https://github.com/yoyo-yeung">GitHub <span aria-hidden="true">↗</span></a>
@@ -53,12 +53,13 @@
       <aside class="hero-details" aria-label="Engineering interests">
         <p class="eyebrow">Engineering focus</p>
         <ul>
-          <li>Backend systems &amp; APIs</li>
-          <li>Full-stack development</li>
-          <li>Databases &amp; performance</li>
-          <li>Generative AI &amp; agent infrastructure</li>
+          <li>Node.js, Python &amp; TypeScript</li>
+          <li>REST, GraphQL &amp; PostgreSQL</li>
+          <li>AWS &amp; event-driven systems</li>
+          <li>LLM integration &amp; software testing</li>
         </ul>
         <div class="education-note">MPhil in Computer Science and Engineering<br><strong>HKUST</strong></div>
+        <a class="text-link experience-link" href="#experience-title">View professional experience <span aria-hidden="true">→</span></a>
       </aside>
     </section>
 
@@ -70,68 +71,68 @@
       <!-- Project information is maintained here as static, indexable HTML. -->
       <div class="project-grid">
         <article class="project-card">
-          <a class="project-image" href="projects/careerlens.html" aria-label="CareerLens case study">
-            <img src="assets/projects/gallery/careerlens-dashboard.webp" alt="CareerLens dashboard with upcoming interviews, follow-ups and application updates" loading="lazy" decoding="async" width="1440" height="1605">
-          </a>
-          <div class="card-content">
-            <p class="category">Productivity / Data management</p>
-            <h3>CareerLens</h3>
-            <p>A local-first job search workspace for capturing vacancies, tracking applications and reviewing recruitment updates.</p>
-            <ul class="project-highlights">
-              <li>Structured extraction, optional AI summarisation and browser extension capture</li>
-              <li>Recruitment email classification, application matching and status review</li>
-              <li>Transactional IndexedDB persistence and application history</li>
-              <li>CSV and JSON data portability in a backend-free architecture</li>
-            </ul>
-            <ul class="tags" aria-label="CareerLens technologies"><li>TypeScript</li><li>React</li><li>Dexie / IndexedDB</li><li>Zod</li></ul>
-            <div class="card-links">
-              <a class="button primary" href="https://yoyo-yeung.github.io/career-lens/" aria-label="View Project: CareerLens">View Project <span aria-hidden="true">↗</span></a>
-              <a class="button secondary" href="https://github.com/yoyo-yeung/career-lens" aria-label="View Source: CareerLens">View Source <span aria-hidden="true">↗</span></a>
-              <a class="case-link" href="projects/careerlens.html">Case study <span aria-hidden="true">→</span></a>
-            </div>
-          </div>
-        </article>
-        <article class="project-card">
-          <a class="project-image" href="projects/daypilot.html" aria-label="DayPilot case study">
-            <img src="assets/projects/gallery/daypilot-calendar.webp" alt="DayPilot desktop calendar with example events and a conversational assistant" loading="lazy" decoding="async" width="1440" height="1000">
-          </a>
-          <div class="card-content">
-            <p class="category">Applied AI / Productivity</p>
-            <h3>DayPilot</h3>
-            <p>A local-first calendar with conversational scheduling and on-device semantic search.</p>
-            <ul class="project-highlights">
-              <li>Natural-language scheduling and deterministic calendar operations</li>
-              <li>Validated AI tool calling with a shared command service</li>
-              <li>On-device text embeddings and semantic search in a Web Worker</li>
-              <li>Conflict detection, confirmation, guarded undo and local persistence</li>
-            </ul>
-            <ul class="tags" aria-label="DayPilot technologies"><li>TypeScript</li><li>React</li><li>Transformers.js</li><li>Zod</li></ul>
-            <div class="card-links">
-              <a class="button primary" href="https://yoyo-yeung.github.io/chat-calender/" aria-label="View Project: DayPilot">View Project <span aria-hidden="true">↗</span></a>
-              <a class="button secondary" href="https://github.com/yoyo-yeung/chat-calender" aria-label="View Source: DayPilot">View Source <span aria-hidden="true">↗</span></a>
-              <a class="case-link" href="projects/daypilot.html">Case study <span aria-hidden="true">→</span></a>
-            </div>
-          </div>
-        </article>
-        <article class="project-card">
           <a class="project-image" href="projects/querybench.html" aria-label="QueryBench case study">
-            <img src="assets/projects/gallery/querybench-workspace.webp" alt="QueryBench SQL workspace with a schema explorer and query results" loading="lazy" decoding="async" width="1440" height="2007">
+            <img src="assets/projects/gallery/querybench-workspace.webp" srcset="assets/projects/thumbnails/querybench-workspace.webp 720w, assets/projects/gallery/querybench-workspace.webp 1440w" sizes="(max-width: 650px) calc(100vw - 58px), (max-width: 900px) calc((100vw - 118px) / 2), (max-width: 1224px) calc((100vw - 180px) / 3), 348px" alt="QueryBench SQL workspace with a schema explorer and query results" loading="lazy" decoding="async" width="1440" height="2007">
           </a>
           <div class="card-content">
             <p class="category">Databases / Performance</p>
             <h3>QueryBench</h3>
-            <p>A browser-based PostgreSQL performance experimentation laboratory for comparing SQL queries.</p>
+            <p>A browser-based PostgreSQL lab for testing whether SQL changes improve performance while preserving correct results.</p>
             <ul class="project-highlights">
-              <li>Real PostgreSQL execution in PGlite with reproducible synthetic datasets</li>
-              <li>Controlled benchmarks with independent database states and statistics</li>
-              <li>Interactive execution plans and automated result correctness verification</li>
-              <li>Optional AI optimisation proposals with explicit approval</li>
+              <li>PostgreSQL execution with PGlite and seeded datasets</li>
+              <li>Controlled benchmarks and independent database states</li>
+              <li>Execution-plan visualisation and result-equivalence checks</li>
+              <li>Reviewed AI optimisation proposals</li>
             </ul>
             <ul class="tags" aria-label="QueryBench technologies"><li>PostgreSQL</li><li>PGlite</li><li>TypeScript</li><li>Web Workers</li></ul>
             <div class="card-links">
               <a class="button primary" href="https://yoyo-yeung.github.io/query-bench/" aria-label="View Project: QueryBench">View Project <span aria-hidden="true">↗</span></a>
               <a class="button secondary" href="https://github.com/yoyo-yeung/query-bench" aria-label="View Source: QueryBench">View Source <span aria-hidden="true">↗</span></a>
-              <a class="case-link" href="projects/querybench.html">Case study <span aria-hidden="true">→</span></a>
+              <a class="case-link" href="projects/querybench.html" aria-label="QueryBench engineering case study">Case study <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card">
+          <a class="project-image" href="projects/careerlens.html" aria-label="CareerLens case study">
+            <img src="assets/projects/gallery/careerlens-dashboard.webp" srcset="assets/projects/thumbnails/careerlens-dashboard.webp 720w, assets/projects/gallery/careerlens-dashboard.webp 1440w" sizes="(max-width: 650px) calc(100vw - 58px), (max-width: 900px) calc((100vw - 118px) / 2), (max-width: 1224px) calc((100vw - 180px) / 3), 348px" alt="CareerLens dashboard with upcoming interviews, follow-ups and application updates" loading="lazy" decoding="async" width="1440" height="1605">
+          </a>
+          <div class="card-content">
+            <p class="category">Productivity / Data management</p>
+            <h3>CareerLens</h3>
+            <p>A local-first workspace that keeps vacancies, job applications and recruitment updates organised in one place.</p>
+            <ul class="project-highlights">
+              <li>Structured job extraction and browser extension capture</li>
+              <li>Email classification and confirmed application matching</li>
+              <li>Transactional IndexedDB persistence and status history</li>
+              <li>CSV/JSON data portability and optional AI summarisation</li>
+            </ul>
+            <ul class="tags" aria-label="CareerLens technologies"><li>TypeScript</li><li>React</li><li>Dexie / IndexedDB</li><li>Zod</li></ul>
+            <div class="card-links">
+              <a class="button primary" href="https://yoyo-yeung.github.io/career-lens/" aria-label="View Project: CareerLens">View Project <span aria-hidden="true">↗</span></a>
+              <a class="button secondary" href="https://github.com/yoyo-yeung/career-lens" aria-label="View Source: CareerLens">View Source <span aria-hidden="true">↗</span></a>
+              <a class="case-link" href="projects/careerlens.html" aria-label="CareerLens engineering case study">Case study <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card">
+          <a class="project-image" href="projects/daypilot.html" aria-label="DayPilot case study">
+            <img src="assets/projects/gallery/daypilot-calendar.webp" srcset="assets/projects/thumbnails/daypilot-calendar.webp 720w, assets/projects/gallery/daypilot-calendar.webp 1440w" sizes="(max-width: 650px) calc(100vw - 58px), (max-width: 900px) calc((100vw - 118px) / 2), (max-width: 1224px) calc((100vw - 180px) / 3), 348px" alt="DayPilot desktop calendar with example events and a conversational assistant" loading="lazy" decoding="async" width="1440" height="1000">
+          </a>
+          <div class="card-content">
+            <p class="category">Applied AI / Productivity</p>
+            <h3>DayPilot</h3>
+            <p>A local-first calendar for managing events through natural language and finding related events with on-device semantic search.</p>
+            <ul class="project-highlights">
+              <li>Natural-language scheduling and deterministic commands</li>
+              <li>Validated AI tool calls and shared calendar service</li>
+              <li>On-device semantic retrieval in a Web Worker</li>
+              <li>Conflict checks, confirmation, undo and local persistence</li>
+            </ul>
+            <ul class="tags" aria-label="DayPilot technologies"><li>TypeScript</li><li>React</li><li>Transformers.js</li><li>Zod</li></ul>
+            <div class="card-links">
+              <a class="button primary" href="https://yoyo-yeung.github.io/chat-calender/" aria-label="View Project: DayPilot">View Project <span aria-hidden="true">↗</span></a>
+              <a class="button secondary" href="https://github.com/yoyo-yeung/chat-calender" aria-label="View Source: DayPilot">View Source <span aria-hidden="true">↗</span></a>
+              <a class="case-link" href="projects/daypilot.html" aria-label="DayPilot engineering case study">Case study <span aria-hidden="true">→</span></a>
             </div>
           </div>
         </article>
@@ -139,7 +140,7 @@
     </section>
 
     <section id="research" class="section" aria-labelledby="research-title">
-      <div class="section-heading"><div><p class="eyebrow">Software engineering research</p><h2 id="research-title">Automated testing</h2></div></div>
+      <div class="section-heading"><div><p class="eyebrow">Software engineering research</p><h2 id="research-title">Automated testing research</h2></div></div>
       <article class="research-card">
         <div>
           <p class="category">MPhil research · HKUST, 2024</p>
@@ -173,9 +174,9 @@
       <div>
         <p class="eyebrow">Background</p>
         <h2 id="about-title">About me</h2>
-        <p>I’m a full-stack and AI software engineer with over five years of professional experience building production generative AI products, scalable backend services and cloud-native applications.</p>
-        <p>I work with Python, JavaScript, TypeScript, React, Node.js, PostgreSQL, AWS and Kafka, including event-driven architectures. My recent work focuses on LLM-powered product features, Model Context Protocol (MCP) and AI agent infrastructure, AI observability and production reliability.</p>
-        <p>My research background in automated software testing informs my approach to software quality, production reliability and practical AI.</p>
+        <p>My professional experience spans backend and full-stack development, from designing APIs and PostgreSQL schemas to deploying AWS services and integrating production AI features.</p>
+        <p>At State.com, I worked on Node.js and TypeScript APIs, database optimisation and AWS infrastructure. At UserTesting, I delivered generative AI features, improved Kafka-based processing reliability and worked on Model Context Protocol (MCP) agent infrastructure.</p>
+        <p>My MPhil research in automated test generation at HKUST developed my interest in fault detection, test coverage and maintainable software.</p>
         <div class="education">
           <h3>Education</h3>
           <p class="education-institution">Hong Kong University of Science and Technology (HKUST)</p>
@@ -188,14 +189,12 @@
       <div class="skills">
         <h3>Technical skills</h3>
         <dl>
-          <div><dt>Programming languages</dt><dd>Python, JavaScript, TypeScript, Java, C++, SQL, Bash</dd></div>
-          <div><dt>Backend &amp; APIs</dt><dd>Node.js, Express.js, REST, GraphQL, Spring MVC, Hibernate</dd></div>
-          <div><dt>Frontend</dt><dd>React, Angular, Ionic, HTML, CSS</dd></div>
-          <div><dt>Databases</dt><dd>PostgreSQL, MySQL, SQL Server, MongoDB, DynamoDB</dd></div>
-          <div><dt>Distributed systems</dt><dd>Kafka, event-driven architectures, microservices</dd></div>
-          <div><dt>Cloud &amp; DevOps</dt><dd>AWS, Azure, Docker, Kubernetes, Terraform, Git, Jenkins, GitHub Actions, CI/CD</dd></div>
-          <div><dt>Generative AI</dt><dd>LLM integration, MCP and agent infrastructure, GenAI pipelines, AI observability</dd></div>
-          <div><dt>Testing &amp; automation</dt><dd>JUnit, Mockito, Selenium, Puppeteer, Playwright, Vitest, TDD, search-based software testing</dd></div>
+          <div><dt>Languages</dt><dd>Python, Java, JavaScript, TypeScript, SQL</dd></div>
+          <div><dt>Backend</dt><dd>Node.js, Express, REST APIs, GraphQL</dd></div>
+          <div><dt>Databases</dt><dd>PostgreSQL, MongoDB, DynamoDB</dd></div>
+          <div><dt>Cloud &amp; DevOps</dt><dd>AWS, Azure, Docker, CI/CD</dd></div>
+          <div><dt>Frontend</dt><dd>React, Angular, Ionic</dd></div>
+          <div><dt>AI &amp; Testing</dt><dd>LLM integration, semantic retrieval, automated testing, mutation testing</dd></div>
         </dl>
       </div>
       <div class="experience" aria-labelledby="experience-title">
@@ -251,7 +250,7 @@
     </section>
 
     <section id="contact" class="section contact-section" aria-labelledby="contact-title">
-      <div><p class="eyebrow">Get in touch</p><h2 id="contact-title">Let’s connect.</h2><p>I’m interested in software engineering opportunities across backend, full-stack, AI, Python and Node.js development.</p></div>
+      <div><p class="eyebrow">Get in touch</p><h2 id="contact-title">Let’s connect.</h2><p>I’m interested in mid-level software engineering, backend and full-stack development opportunities.</p></div>
       <div class="contact-links">
         <a href="https://github.com/yoyo-yeung"><span><strong>GitHub</strong><small>github.com/yoyo-yeung</small></span><span aria-hidden="true">↗</span></a>
         <a href="https://www.linkedin.com/in/yoyo-yeung/"><span><strong>LinkedIn</strong><small>linkedin.com/in/yoyo-yeung</small></span><span aria-hidden="true">↗</span></a>
