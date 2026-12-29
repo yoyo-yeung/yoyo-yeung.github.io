@@ -5,7 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Research into improving automated test generation using domain-specific debugging insights.">
   <meta name="color-scheme" content="light dark">
-  <title>AutoBoost | Yoyo Yeung</title>
+  <meta name="author" content="Yoyo Yeung">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Yoyo Yeung">
+  <meta property="og:title" content="AutoBoost — Automated test generation research | Yoyo Yeung">
+  <meta property="og:description" content="Research into improving automated test generation using domain-specific debugging insights.">
+  <meta property="og:url" content="https://yoyo-yeung.github.io/projects/autoboost.html">
+  <meta property="og:image" content="https://yoyo-yeung.github.io/assets/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Yoyo Yeung — Software Engineer / Backend Developer. MPhil, Computer Science and Engineering, HKUST.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AutoBoost — Automated test generation research | Yoyo Yeung">
+  <meta name="twitter:description" content="Research into improving automated test generation using domain-specific debugging insights.">
+  <meta name="twitter:image" content="https://yoyo-yeung.github.io/assets/social-preview.png">
+  <meta name="twitter:image:alt" content="Yoyo Yeung — Software Engineer / Backend Developer. MPhil, Computer Science and Engineering, HKUST.">
+  <title>AutoBoost — Automated test generation research | Yoyo Yeung</title>
   <link rel="canonical" href="https://yoyo-yeung.github.io/projects/autoboost.html">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <script src="../js/main.js"></script>
@@ -15,14 +31,14 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="../index.html#home"><span class="monogram" aria-hidden="true">YY</span> Yoyo Yeung</a>
+      <a class="brand" href="../#home"><span class="monogram" aria-hidden="true">YY</span> Yoyo Yeung</a>
       <nav aria-label="Main navigation">
         <ul class="nav-list">
-          <li><a href="../index.html#home">Home</a></li>
-          <li><a href="../index.html#projects">Projects</a></li>
-          <li><a href="../index.html#research">Research</a></li>
-          <li><a href="../index.html#about">About</a></li>
-          <li><a href="../index.html#contact">Contact</a></li>
+          <li><a href="../#home">Home</a></li>
+          <li><a href="../#projects">Projects</a></li>
+          <li><a href="../#research">Research</a></li>
+          <li><a href="../#about">About</a></li>
+          <li><a href="../#contact">Contact</a></li>
         </ul>
       </nav>
       <button id="theme-toggle" class="theme-toggle" type="button" hidden aria-label="Switch color theme">
@@ -33,7 +49,7 @@
   </header>
   <main id="main" tabindex="-1" class="container case-page">
     <section class="case-hero" aria-labelledby="case-title">
-      <a class="back-link" href="../index.html#research"><span aria-hidden="true">←</span> Back to research</a>
+      <a class="back-link" href="../#research"><span aria-hidden="true">←</span> Back to research</a>
       <p class="eyebrow">MPhil research · HKUST, 2024</p>
       <h1 id="case-title">AutoBoost<span class="accent">.</span></h1>
       <p class="hero-intro">Research into improving automated test generation using domain-specific debugging insights.</p>
@@ -48,7 +64,7 @@
         <section class="case-block"><h3>Technical architecture</h3><p>The repository describes a Java-based testing workflow that takes failing tests as input, generates additional cases and evaluates complementary mutant kills alongside EvoSuite. The documented experiment environment uses OpenJDK 8 and Podman.</p></section>
         <section class="case-block"><h3>Engineering challenges</h3><p>The evaluation must distinguish additional fault-detection ability from redundant tests. Mutation testing compares whether different suites detect small injected program faults, allowing analysis of unique, rare and unlikely mutant kills.</p></section>
         <section class="case-block"><h3>Design decisions and trade-offs</h3><p>AutoBoost complements existing automated generators while using information from failing tests and the debugging process. Its effectiveness is therefore tied to available debugging insights and the evaluated subjects. The mutation analysis provides a repeatable evaluation signal for test-suite effectiveness.</p></section>
-        <section class="case-block"><h3>Verified outcome</h3><p>The public repository reports complementary-kill percentages and EvoSuite coverage gaps for ten Java projects. Examples include Lang, JacksonXml and JacksonCore. The reported results show complementary mutant kills across the evaluated projects. The repository tables provide project-level values rather than a single overall improvement claim.</p></section>
+        <section class="case-block"><h3>Documented outcome</h3><p>The public repository reports complementary-kill percentages and EvoSuite coverage gaps for ten Java projects. Examples include Lang, JacksonXml and JacksonCore. The reported results show complementary mutant kills across the evaluated projects. The repository tables provide project-level values rather than a single overall improvement claim.</p></section>
       </div>
     </section>
 
@@ -89,6 +105,6 @@
       </ul>
     </section>
   </main>
-  <footer class="site-footer"><div class="container footer-inner"><span>© Yoyo Yeung</span><a href="../index.html#projects">Explore other projects <span aria-hidden="true">→</span></a></div></footer>
+  <footer class="site-footer"><div class="container footer-inner"><span>© Yoyo Yeung</span><a href="../#projects">Explore other projects <span aria-hidden="true">→</span></a></div></footer>
 </body>
 </html>

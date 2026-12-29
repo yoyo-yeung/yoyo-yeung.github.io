@@ -5,7 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A local-first job search workspace for capturing vacancies, tracking applications and reviewing recruitment updates.">
   <meta name="color-scheme" content="light dark">
-  <title>CareerLens | Yoyo Yeung</title>
+  <meta name="author" content="Yoyo Yeung">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Yoyo Yeung">
+  <meta property="og:title" content="CareerLens — Local-first job search workspace | Yoyo Yeung">
+  <meta property="og:description" content="A local-first job search workspace for capturing vacancies, tracking applications and reviewing recruitment updates.">
+  <meta property="og:url" content="https://yoyo-yeung.github.io/projects/careerlens.html">
+  <meta property="og:image" content="https://yoyo-yeung.github.io/assets/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Yoyo Yeung — Software Engineer / Backend Developer. MPhil, Computer Science and Engineering, HKUST.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CareerLens — Local-first job search workspace | Yoyo Yeung">
+  <meta name="twitter:description" content="A local-first job search workspace for capturing vacancies, tracking applications and reviewing recruitment updates.">
+  <meta name="twitter:image" content="https://yoyo-yeung.github.io/assets/social-preview.png">
+  <meta name="twitter:image:alt" content="Yoyo Yeung — Software Engineer / Backend Developer. MPhil, Computer Science and Engineering, HKUST.">
+  <title>CareerLens — Local-first job search workspace | Yoyo Yeung</title>
   <link rel="canonical" href="https://yoyo-yeung.github.io/projects/careerlens.html">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <script src="../js/main.js"></script>
@@ -15,14 +31,14 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="../index.html#home"><span class="monogram" aria-hidden="true">YY</span> Yoyo Yeung</a>
+      <a class="brand" href="../#home"><span class="monogram" aria-hidden="true">YY</span> Yoyo Yeung</a>
       <nav aria-label="Main navigation">
         <ul class="nav-list">
-          <li><a href="../index.html#home">Home</a></li>
-          <li><a href="../index.html#projects">Projects</a></li>
-          <li><a href="../index.html#research">Research</a></li>
-          <li><a href="../index.html#about">About</a></li>
-          <li><a href="../index.html#contact">Contact</a></li>
+          <li><a href="../#home">Home</a></li>
+          <li><a href="../#projects">Projects</a></li>
+          <li><a href="../#research">Research</a></li>
+          <li><a href="../#about">About</a></li>
+          <li><a href="../#contact">Contact</a></li>
         </ul>
       </nav>
       <button id="theme-toggle" class="theme-toggle" type="button" hidden aria-label="Switch color theme">
@@ -33,7 +49,7 @@
   </header>
   <main id="main" tabindex="-1" class="container case-page">
     <section class="case-hero" aria-labelledby="case-title">
-      <a class="back-link" href="../index.html#projects"><span aria-hidden="true">←</span> Back to projects</a>
+      <a class="back-link" href="../#projects"><span aria-hidden="true">←</span> Back to projects</a>
       <p class="eyebrow">Productivity / Data management</p>
       <h1 id="case-title">CareerLens<span class="accent">.</span></h1>
       <p class="hero-intro">A local-first job search workspace for capturing vacancies, tracking applications and reviewing recruitment updates.</p>
@@ -48,7 +64,7 @@
         <section class="case-block"><h3>Technical architecture</h3><p>A React and TypeScript interface calls domain services with Zod validation. A repository interface isolates Dexie and IndexedDB persistence. The Manifest V3 extension reads the active tab after an explicit action and transfers validated data through clipboard or JSON. CSV and versioned JSON support portable records.</p></section>
         <section class="case-block"><h3>Engineering challenges</h3><p>Cross-origin restrictions make arbitrary vacancy fetching unreliable from a static site. The extension and pasted-content workflow address capture. Similar company or role names and out-of-order recruitment emails require ranked matches, evidence, explicit confirmation and chronology guards.</p></section>
         <section class="case-block"><h3>Design decisions and trade-offs</h3><p>Core workflows run locally and require no account or credentials. Optional OpenRouter job processing uses consent and an in-memory key with local fallbacks. Email classification stays local. Transactional status history, duplicate review and backup import protect consistency, while browser storage limits require portable backups.</p></section>
-        <section class="case-block"><h3>Verified outcome</h3><p>The repository&#x27;s 29 December 2026 release validation records 77 unit/repository tests, 24 production browser tests and 7 browser extension tests passing. The extension checks included actual unpacked Chromium capture. Screenshots show the built application with fictional demonstration records.</p></section>
+        <section class="case-block"><h3>Documented outcome</h3><p>The repository&#x27;s 29 December 2026 release validation records 77 unit/repository tests, 24 production browser tests and 7 browser extension tests passing. The extension checks included actual unpacked Chromium capture. Screenshots show the built application with fictional demonstration records.</p></section>
       </div>
     </section>
 
@@ -85,6 +101,6 @@
       </ul>
     </section>
   </main>
-  <footer class="site-footer"><div class="container footer-inner"><span>© Yoyo Yeung</span><a href="../index.html#projects">Explore other projects <span aria-hidden="true">→</span></a></div></footer>
+  <footer class="site-footer"><div class="container footer-inner"><span>© Yoyo Yeung</span><a href="../#projects">Explore other projects <span aria-hidden="true">→</span></a></div></footer>
 </body>
 </html>

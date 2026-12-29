@@ -9,3 +9,5 @@
 - Do not publish private contact information, a CV or an email address without explicit approval. Do not invent credentials, employment history, results or testimonials.
 - Keep the positioning suitable for software engineering, backend, full-stack, Python and Node.js roles without claiming a seniority level.
 - Preview with python3 -m http.server 8000 from the repository root. Check desktop and mobile layouts, keyboard navigation, theme switching and persistence, internal anchors, external URLs, and browser console errors before changes are considered complete.
+- Keep the repository Pages publishing source at the existing default branch and root unless the owner authorises changes. Preserve the independent project paths /career-lens/, /chat-calender/ and /query-bench/, and never register a root-scoped service worker.
+- Keep the canonical URLs, Open Graph metadata, social preview, sitemap and robots.txt consistent with the public portfolio. Deploy only with explicit owner authorisation.

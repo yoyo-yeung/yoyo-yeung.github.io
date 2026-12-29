@@ -5,7 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A browser-based PostgreSQL performance experimentation laboratory for comparing SQL queries.">
   <meta name="color-scheme" content="light dark">
-  <title>QueryBench | Yoyo Yeung</title>
+  <meta name="author" content="Yoyo Yeung">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Yoyo Yeung">
+  <meta property="og:title" content="QueryBench — PostgreSQL benchmarking case study | Yoyo Yeung">
+  <meta property="og:description" content="A browser-based PostgreSQL performance experimentation laboratory for comparing SQL queries.">
+  <meta property="og:url" content="https://yoyo-yeung.github.io/projects/querybench.html">
+  <meta property="og:image" content="https://yoyo-yeung.github.io/assets/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Yoyo Yeung — Software Engineer / Backend Developer. MPhil, Computer Science and Engineering, HKUST.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="QueryBench — PostgreSQL benchmarking case study | Yoyo Yeung">
+  <meta name="twitter:description" content="A browser-based PostgreSQL performance experimentation laboratory for comparing SQL queries.">
+  <meta name="twitter:image" content="https://yoyo-yeung.github.io/assets/social-preview.png">
+  <meta name="twitter:image:alt" content="Yoyo Yeung — Software Engineer / Backend Developer. MPhil, Computer Science and Engineering, HKUST.">
+  <title>QueryBench — PostgreSQL benchmarking case study | Yoyo Yeung</title>
   <link rel="canonical" href="https://yoyo-yeung.github.io/projects/querybench.html">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <script src="../js/main.js"></script>
@@ -15,14 +31,14 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="../index.html#home"><span class="monogram" aria-hidden="true">YY</span> Yoyo Yeung</a>
+      <a class="brand" href="../#home"><span class="monogram" aria-hidden="true">YY</span> Yoyo Yeung</a>
       <nav aria-label="Main navigation">
         <ul class="nav-list">
-          <li><a href="../index.html#home">Home</a></li>
-          <li><a href="../index.html#projects">Projects</a></li>
-          <li><a href="../index.html#research">Research</a></li>
-          <li><a href="../index.html#about">About</a></li>
-          <li><a href="../index.html#contact">Contact</a></li>
+          <li><a href="../#home">Home</a></li>
+          <li><a href="../#projects">Projects</a></li>
+          <li><a href="../#research">Research</a></li>
+          <li><a href="../#about">About</a></li>
+          <li><a href="../#contact">Contact</a></li>
         </ul>
       </nav>
       <button id="theme-toggle" class="theme-toggle" type="button" hidden aria-label="Switch color theme">
@@ -33,7 +49,7 @@
   </header>
   <main id="main" tabindex="-1" class="container case-page">
     <section class="case-hero" aria-labelledby="case-title">
-      <a class="back-link" href="../index.html#projects"><span aria-hidden="true">←</span> Back to projects</a>
+      <a class="back-link" href="../#projects"><span aria-hidden="true">←</span> Back to projects</a>
       <p class="eyebrow">Databases / Performance</p>
       <h1 id="case-title">QueryBench<span class="accent">.</span></h1>
       <p class="hero-intro">A browser-based PostgreSQL performance experimentation laboratory for comparing SQL queries.</p>
@@ -48,7 +64,7 @@
         <section class="case-block"><h3>Technical architecture</h3><p>The React and TypeScript interface uses dedicated database and dataset Web Workers. PGlite executes PostgreSQL in WebAssembly. Independent variant workers restore equivalent datasets or the same captured workspace snapshot. IndexedDB persists experiment settings, SQL history and reports.</p></section>
         <section class="case-block"><h3>Engineering challenges</h3><p>Setup SQL, warm-ups, order effects and query failures can bias comparisons. Result verification must account for duplicates, row ordering, NULL values, numeric precision and incomplete results. The benchmark engine separates setup from measurement and records failures and raw observations.</p></section>
         <section class="case-block"><h3>Design decisions and trade-offs</h3><p>Independent workers, read-only measured queries, alternating variant order and duplicate-aware comparisons support controlled comparisons. AI proposals require explicit approval and validation before a separate benchmark. Browser scheduling, WebAssembly and hardware affect timings, so reports describe a documented browser experiment.</p></section>
-        <section class="case-block"><h3>Verified outcome</h3><p>The documented index comparison used seed 42, 100 base records, three measured iterations and no warm-ups. All eight correctness cases passed. Mean worker-observed duration was 0.567 ms for the baseline and 0.767 ms for the candidate, so the candidate was slower in that run. This demonstrates correctness verification and honest reporting of an unsuccessful optimisation.</p></section>
+        <section class="case-block"><h3>Documented outcome</h3><p>The documented index comparison used seed 42, 100 base records, three measured iterations and no warm-ups. All eight correctness cases passed. Mean worker-observed duration was 0.567 ms for the baseline and 0.767 ms for the candidate, so the candidate was slower in that run. This demonstrates correctness verification and honest reporting of an unsuccessful optimisation.</p></section>
       </div>
     </section>
 
@@ -77,6 +93,6 @@
       </ul>
     </section>
   </main>
-  <footer class="site-footer"><div class="container footer-inner"><span>© Yoyo Yeung</span><a href="../index.html#projects">Explore other projects <span aria-hidden="true">→</span></a></div></footer>
+  <footer class="site-footer"><div class="container footer-inner"><span>© Yoyo Yeung</span><a href="../#projects">Explore other projects <span aria-hidden="true">→</span></a></div></footer>
 </body>
 </html>

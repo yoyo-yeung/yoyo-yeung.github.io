@@ -5,7 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A local-first personal calendar with conversational scheduling and on-device semantic search.">
   <meta name="color-scheme" content="light dark">
-  <title>DayPilot | Yoyo Yeung</title>
+  <meta name="author" content="Yoyo Yeung">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Yoyo Yeung">
+  <meta property="og:title" content="DayPilot — Conversational calendar &amp; semantic search | Yoyo Yeung">
+  <meta property="og:description" content="A local-first personal calendar with conversational scheduling and on-device semantic search.">
+  <meta property="og:url" content="https://yoyo-yeung.github.io/projects/daypilot.html">
+  <meta property="og:image" content="https://yoyo-yeung.github.io/assets/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Yoyo Yeung — Software Engineer / Backend Developer. MPhil, Computer Science and Engineering, HKUST.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DayPilot — Conversational calendar &amp; semantic search | Yoyo Yeung">
+  <meta name="twitter:description" content="A local-first personal calendar with conversational scheduling and on-device semantic search.">
+  <meta name="twitter:image" content="https://yoyo-yeung.github.io/assets/social-preview.png">
+  <meta name="twitter:image:alt" content="Yoyo Yeung — Software Engineer / Backend Developer. MPhil, Computer Science and Engineering, HKUST.">
+  <title>DayPilot — Conversational calendar &amp; semantic search | Yoyo Yeung</title>
   <link rel="canonical" href="https://yoyo-yeung.github.io/projects/daypilot.html">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <script src="../js/main.js"></script>
@@ -15,14 +31,14 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="../index.html#home"><span class="monogram" aria-hidden="true">YY</span> Yoyo Yeung</a>
+      <a class="brand" href="../#home"><span class="monogram" aria-hidden="true">YY</span> Yoyo Yeung</a>
       <nav aria-label="Main navigation">
         <ul class="nav-list">
-          <li><a href="../index.html#home">Home</a></li>
-          <li><a href="../index.html#projects">Projects</a></li>
-          <li><a href="../index.html#research">Research</a></li>
-          <li><a href="../index.html#about">About</a></li>
-          <li><a href="../index.html#contact">Contact</a></li>
+          <li><a href="../#home">Home</a></li>
+          <li><a href="../#projects">Projects</a></li>
+          <li><a href="../#research">Research</a></li>
+          <li><a href="../#about">About</a></li>
+          <li><a href="../#contact">Contact</a></li>
         </ul>
       </nav>
       <button id="theme-toggle" class="theme-toggle" type="button" hidden aria-label="Switch color theme">
@@ -33,7 +49,7 @@
   </header>
   <main id="main" tabindex="-1" class="container case-page">
     <section class="case-hero" aria-labelledby="case-title">
-      <a class="back-link" href="../index.html#projects"><span aria-hidden="true">←</span> Back to projects</a>
+      <a class="back-link" href="../#projects"><span aria-hidden="true">←</span> Back to projects</a>
       <p class="eyebrow">Applied AI / Productivity</p>
       <h1 id="case-title">DayPilot<span class="accent">.</span></h1>
       <p class="hero-intro">A local-first personal calendar with conversational scheduling and on-device semantic search.</p>
@@ -47,8 +63,8 @@
         <section class="case-block"><h3>Solution</h3><p>DayPilot supports month, week and day views, conversational event creation and updates, conflict detection, available-time search and retrieval by meaning. Basic commands work without credentials, while optional AI mode maps language-model tool calls to typed calendar commands.</p></section>
         <section class="case-block"><h3>Technical architecture</h3><p>React presentation and Zustand state call a shared CalendarService with runtime-validated commands and an event repository backed by localStorage. Semantic search uses a pinned MiniLM model through Transformers.js and ONNX Runtime Web in a Web Worker, producing 384-dimensional embeddings cached in IndexedDB.</p></section>
         <section class="case-block"><h3>Engineering challenges</h3><p>Natural-language dates and daylight-saving transitions can be ambiguous. Conflicting or duplicate requests need clarification, previews and confirmation. Embedding changes require cache invalidation and stale inference protection when calendar content changes.</p></section>
-        <section class="case-block"><h3>Design decisions and trade-offs</h3><p>Deterministic operations and optional AI tool calling share one validated service. Mutations require confirmation and support guarded, session-local undo. The local embedding worker avoids sending event text for semantic search, while optional OpenRouter processing requires a user-supplied key and consent. Model downloads and browser storage impose device and capacity limits.</p></section>
-        <section class="case-block"><h3>Verified outcome</h3><p>The 20 December 2026 release documentation records 109 unit tests and 21 browser tests passing in Microsoft Edge. A real-model evaluation achieved mean Recall@5 of 1.000 on five hand-labelled queries over 12 fictional events. This small fixture measures retrieval recall within that evaluation only.</p></section>
+        <section class="case-block"><h3>Design decisions and trade-offs</h3><p>Deterministic operations and optional AI tool calling share one validated service. Assistant-proposed changes require confirmation and support guarded, session-local undo. The local embedding worker avoids sending event text for semantic search, while optional OpenRouter processing requires a user-supplied key and consent. Model downloads and browser storage impose device and capacity limits.</p></section>
+        <section class="case-block"><h3>Documented outcome</h3><p>The 20 December 2026 release documentation records 109 unit tests and 21 browser tests passing in Microsoft Edge. A real-model evaluation achieved mean Recall@5 of 1.000 on five hand-labelled queries over 12 fictional events. This small fixture measures retrieval recall within that evaluation only.</p></section>
       </div>
     </section>
 
@@ -80,6 +96,6 @@
       </ul>
     </section>
   </main>
-  <footer class="site-footer"><div class="container footer-inner"><span>© Yoyo Yeung</span><a href="../index.html#projects">Explore other projects <span aria-hidden="true">→</span></a></div></footer>
+  <footer class="site-footer"><div class="container footer-inner"><span>© Yoyo Yeung</span><a href="../#projects">Explore other projects <span aria-hidden="true">→</span></a></div></footer>
 </body>
 </html>
