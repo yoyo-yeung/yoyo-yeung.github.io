@@ -70,36 +70,69 @@
       <!-- Project information is maintained here as static, indexable HTML. -->
       <div class="project-grid">
         <article class="project-card">
-          <div class="project-image"><img src="assets/projects/careerlens.jpg" alt="CareerLens dashboard showing upcoming interviews, follow-ups and application updates" loading="lazy" decoding="async" width="861" height="960"></div>
+          <a class="project-image" href="projects/careerlens.html" aria-label="CareerLens case study">
+            <img src="assets/projects/gallery/careerlens-dashboard.webp" alt="CareerLens dashboard with upcoming interviews, follow-ups and application updates" loading="lazy" decoding="async" width="1440" height="1605">
+          </a>
           <div class="card-content">
             <p class="category">Productivity / Data management</p>
             <h3>CareerLens</h3>
-            <p>A local-first job search workspace for tracking applications, capturing vacancies and reviewing recruitment updates.</p>
-            <p class="project-detail">Typed domain services, transactional browser storage and explainable email matching.</p>
-            <ul class="tags" aria-label="CareerLens technologies"><li>TypeScript</li><li>React</li><li>IndexedDB</li></ul>
-            <div class="card-links"><a href="https://yoyo-yeung.github.io/career-lens/" aria-label="Open project: CareerLens">Open project <span aria-hidden="true">↗</span></a><a href="https://github.com/yoyo-yeung/career-lens" aria-label="Source code: CareerLens">Source code <span aria-hidden="true">↗</span></a></div>
+            <p>A local-first job search workspace for capturing vacancies, tracking applications and reviewing recruitment updates.</p>
+            <ul class="project-highlights">
+              <li>Structured extraction, optional AI summarisation and browser extension capture</li>
+              <li>Recruitment email classification, application matching and status review</li>
+              <li>Transactional IndexedDB persistence and application history</li>
+              <li>CSV and JSON data portability in a backend-free architecture</li>
+            </ul>
+            <ul class="tags" aria-label="CareerLens technologies"><li>TypeScript</li><li>React</li><li>Dexie / IndexedDB</li><li>Zod</li></ul>
+            <div class="card-links">
+              <a class="button primary" href="https://yoyo-yeung.github.io/career-lens/" aria-label="View Project: CareerLens">View Project <span aria-hidden="true">↗</span></a>
+              <a class="button secondary" href="https://github.com/yoyo-yeung/career-lens" aria-label="View Source: CareerLens">View Source <span aria-hidden="true">↗</span></a>
+              <a class="case-link" href="projects/careerlens.html">Case study <span aria-hidden="true">→</span></a>
+            </div>
           </div>
         </article>
         <article class="project-card">
-          <div class="project-image"><img src="assets/projects/daypilot.jpg" alt="DayPilot calendar with example events and a conversational assistant" loading="lazy" decoding="async" width="960" height="666"></div>
+          <a class="project-image" href="projects/daypilot.html" aria-label="DayPilot case study">
+            <img src="assets/projects/gallery/daypilot-calendar.webp" alt="DayPilot desktop calendar with example events and a conversational assistant" loading="lazy" decoding="async" width="1440" height="1000">
+          </a>
           <div class="card-content">
             <p class="category">Applied AI / Productivity</p>
             <h3>DayPilot</h3>
-            <p>A personal calendar with conversational scheduling, conflict detection and on-device semantic search.</p>
-            <p class="project-detail">Validated calendar commands, local inference in a Web Worker and confirmation before changes.</p>
-            <ul class="tags" aria-label="DayPilot technologies"><li>TypeScript</li><li>React</li><li>Transformers.js</li></ul>
-            <div class="card-links"><a href="https://yoyo-yeung.github.io/chat-calender/" aria-label="Open project: DayPilot">Open project <span aria-hidden="true">↗</span></a><a href="https://github.com/yoyo-yeung/chat-calender" aria-label="Source code: DayPilot">Source code <span aria-hidden="true">↗</span></a></div>
+            <p>A local-first calendar with conversational scheduling and on-device semantic search.</p>
+            <ul class="project-highlights">
+              <li>Natural-language scheduling and deterministic calendar operations</li>
+              <li>Validated AI tool calling with a shared command service</li>
+              <li>On-device text embeddings and semantic search in a Web Worker</li>
+              <li>Conflict detection, confirmation, guarded undo and local persistence</li>
+            </ul>
+            <ul class="tags" aria-label="DayPilot technologies"><li>TypeScript</li><li>React</li><li>Transformers.js</li><li>Zod</li></ul>
+            <div class="card-links">
+              <a class="button primary" href="https://yoyo-yeung.github.io/chat-calender/" aria-label="View Project: DayPilot">View Project <span aria-hidden="true">↗</span></a>
+              <a class="button secondary" href="https://github.com/yoyo-yeung/chat-calender" aria-label="View Source: DayPilot">View Source <span aria-hidden="true">↗</span></a>
+              <a class="case-link" href="projects/daypilot.html">Case study <span aria-hidden="true">→</span></a>
+            </div>
           </div>
         </article>
         <article class="project-card">
-          <div class="project-image"><img src="assets/projects/querybench.jpg" alt="QueryBench SQL editor with a schema explorer and query results" loading="lazy" decoding="async" width="688" height="960"></div>
+          <a class="project-image" href="projects/querybench.html" aria-label="QueryBench case study">
+            <img src="assets/projects/gallery/querybench-workspace.webp" alt="QueryBench SQL workspace with a schema explorer and query results" loading="lazy" decoding="async" width="1440" height="2007">
+          </a>
           <div class="card-content">
             <p class="category">Databases / Performance</p>
             <h3>QueryBench</h3>
-            <p>A browser-based PostgreSQL lab for comparing SQL queries, generating reproducible datasets and exploring execution plans.</p>
-            <p class="project-detail">Isolated benchmarks, result equivalence checks and real SQL execution in PGlite.</p>
-            <ul class="tags" aria-label="QueryBench technologies"><li>PostgreSQL</li><li>TypeScript</li><li>Web Workers</li></ul>
-            <div class="card-links"><a href="https://yoyo-yeung.github.io/query-bench/" aria-label="Open project: QueryBench">Open project <span aria-hidden="true">↗</span></a><a href="https://github.com/yoyo-yeung/query-bench" aria-label="Source code: QueryBench">Source code <span aria-hidden="true">↗</span></a></div>
+            <p>A browser-based PostgreSQL performance experimentation laboratory for comparing SQL queries.</p>
+            <ul class="project-highlights">
+              <li>Real PostgreSQL execution in PGlite with reproducible synthetic datasets</li>
+              <li>Controlled benchmarks with independent database states and statistics</li>
+              <li>Interactive execution plans and automated result correctness verification</li>
+              <li>Optional AI optimisation proposals with explicit approval</li>
+            </ul>
+            <ul class="tags" aria-label="QueryBench technologies"><li>PostgreSQL</li><li>PGlite</li><li>TypeScript</li><li>Web Workers</li></ul>
+            <div class="card-links">
+              <a class="button primary" href="https://yoyo-yeung.github.io/query-bench/" aria-label="View Project: QueryBench">View Project <span aria-hidden="true">↗</span></a>
+              <a class="button secondary" href="https://github.com/yoyo-yeung/query-bench" aria-label="View Source: QueryBench">View Source <span aria-hidden="true">↗</span></a>
+              <a class="case-link" href="projects/querybench.html">Case study <span aria-hidden="true">→</span></a>
+            </div>
           </div>
         </article>
       </div>
@@ -109,16 +142,30 @@
       <div class="section-heading"><div><p class="eyebrow">Software engineering research</p><h2 id="research-title">Automated testing</h2></div></div>
       <article class="research-card">
         <div>
-          <p class="category">Research project</p>
+          <p class="category">MPhil research · HKUST, 2024</p>
           <h3>AutoBoost</h3>
-          <p>Developed during my MPhil at HKUST (2020–2024), AutoBoost combines domain-specific debugging insights with automated test generation to improve fault detection and test coverage. It generates complementary test cases targeting gaps in suites produced by tools such as EvoSuite.</p>
-          <ul class="tags" aria-label="AutoBoost research topics"><li>Java</li><li>Mutation testing</li><li>Test generation</li><li>EvoSuite</li></ul>
-          <a class="text-link" href="https://github.com/yoyo-yeung/AutoBoost">Explore the research and results <span aria-hidden="true">↗</span></a>
+          <p>A research tool that improves automated test generation by incorporating domain-specific debugging insights.</p>
+          <ul class="project-highlights">
+            <li>Complements existing test generation tools, including EvoSuite</li>
+            <li>Generates additional tests from existing failing cases</li>
+            <li>Targets rare and unlikely execution paths and inputs</li>
+            <li>Evaluates complementary fault detection through mutation testing</li>
+          </ul>
+          <ul class="tags" aria-label="AutoBoost research technologies"><li>Java</li><li>EvoSuite</li><li>Mutation testing</li><li>Podman</li></ul>
+          <div class="research-links">
+            <a class="button primary" href="projects/autoboost.html">View Project <span aria-hidden="true">→</span></a>
+            <a class="button secondary" href="https://github.com/yoyo-yeung/AutoBoost">View Source <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="https://doi.org/10.14711/thesis-991013340354403412">Read Research <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
-        <div class="research-method">
-          <h4>Research areas</h4>
-          <ul><li>Automated test generation</li><li>Rare execution paths</li><li>Mutation coverage</li><li>Fault detection evaluation</li></ul>
-        </div>
+        <figure class="research-flow">
+          <ol aria-label="Conceptual AutoBoost research workflow">
+            <li><strong>Existing test suites</strong><span>Identify complementary test opportunities</span></li>
+            <li><strong>AutoBoost</strong><span>Use failing tests and debugging insights to generate additional cases</span></li>
+            <li><strong>Mutation evaluation</strong><span>Compare unique, rare and unlikely mutant kills with EvoSuite results</span></li>
+          </ol>
+          <figcaption>Conceptual research workflow based on the AutoBoost repository.</figcaption>
+        </figure>
       </article>
     </section>
 

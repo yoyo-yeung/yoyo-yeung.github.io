@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A local-first job search workspace for capturing vacancies, tracking applications and reviewing recruitment updates.">
+  <meta name="color-scheme" content="light dark">
+  <title>CareerLens | Yoyo Yeung</title>
+  <link rel="canonical" href="https://yoyo-yeung.github.io/projects/careerlens.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/main.css">
+  <script src="../js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html#home"><span class="monogram" aria-hidden="true">YY</span> Yoyo Yeung</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="../index.html#home">Home</a></li>
+          <li><a href="../index.html#projects">Projects</a></li>
+          <li><a href="../index.html#research">Research</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" type="button" hidden aria-label="Switch color theme">
+        <svg class="sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+        <svg class="moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.9 13.1A9 9 0 0 1 10.9 3.1 9 9 0 1 0 20.9 13.1Z"/></svg>
+      </button>
+    </div>
+  </header>
+  <main id="main" class="container case-page">
+    <section class="case-hero" aria-labelledby="case-title">
+      <a class="back-link" href="../index.html#projects"><span aria-hidden="true">←</span> Back to projects</a>
+      <p class="eyebrow">Productivity / Data management</p>
+      <h1 id="case-title">CareerLens<span class="accent">.</span></h1>
+      <p class="hero-intro">A local-first job search workspace for capturing vacancies, tracking applications and reviewing recruitment updates.</p>
+      <ul class="tags" aria-label="Project technologies"><li>React</li><li>TypeScript</li><li>Vite</li><li>Dexie / IndexedDB</li><li>Zod</li><li>Zustand</li><li>Manifest V3</li></ul>
+      <div class="hero-actions"><a class="button primary" href="https://yoyo-yeung.github.io/career-lens/">View Project <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://github.com/yoyo-yeung/career-lens">View Source <span aria-hidden="true">↗</span></a></div>
+    </section>
+    <section class="case-section" aria-labelledby="case-study-title">
+      <h2 id="case-study-title">Engineering case study</h2>
+      <div class="case-grid">
+        <section class="case-block"><h3>Problem</h3><p>Job seekers need to preserve vacancy information, track changing application statuses and connect recruitment messages to the correct applications without depending on a hosted service.</p></section>
+        <section class="case-block"><h3>Solution</h3><p>CareerLens combines manual and structured job capture, a browser extension, application tracking, email review and analytics. Capture supports pasted text or HTML and JobPosting JSON-LD, with independent optional AI extraction and summarisation.</p></section>
+        <section class="case-block"><h3>Technical architecture</h3><p>A React and TypeScript interface calls domain services with Zod validation. A repository interface isolates Dexie and IndexedDB persistence. The Manifest V3 extension reads the active tab after an explicit action and transfers validated data through clipboard or JSON. CSV and versioned JSON support portable records.</p></section>
+        <section class="case-block"><h3>Engineering challenges</h3><p>Cross-origin restrictions make arbitrary vacancy fetching unreliable from a static site. The extension and pasted-content workflow address capture. Similar company or role names and out-of-order recruitment emails require ranked matches, evidence, explicit confirmation and chronology guards.</p></section>
+        <section class="case-block"><h3>Design decisions and trade-offs</h3><p>Core workflows run locally and require no account or credentials. Optional OpenRouter job processing uses consent and an in-memory key with local fallbacks. Email classification stays local. Transactional status history, duplicate review and backup import protect consistency, while browser storage limits require portable backups.</p></section>
+        <section class="case-block"><h3>Verified outcome</h3><p>The repository&#x27;s 29 December 2026 release validation records 77 unit/repository tests, 24 production browser tests and 7 browser extension tests passing. The extension checks included actual unpacked Chromium capture. Screenshots show the built application with fictional demonstration records.</p></section>
+      </div>
+    </section>
+
+    <section class="case-section" aria-labelledby="screenshots-title">
+      <h2 id="screenshots-title">Project screenshots</h2>
+      <p>Original application screenshots from the repository documentation, showing demonstration data. Select an image to view its full resolution.</p>
+      <div class="case-gallery">
+        <figure>
+          <a href="../assets/projects/gallery/careerlens-dashboard.webp" aria-label="View full-size screenshot: Dashboard"><img src="../assets/projects/gallery/careerlens-dashboard.webp" alt="Upcoming interviews, assessments, follow-ups and email suggestions." width="1440" height="1605" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Dashboard</strong>Upcoming interviews, assessments, follow-ups and email suggestions.</figcaption>
+        </figure>
+        <figure>
+          <a href="../assets/projects/gallery/careerlens-applications.webp" aria-label="View full-size screenshot: Application tracking"><img src="../assets/projects/gallery/careerlens-applications.webp" alt="Searchable application table and status management." width="1440" height="1300" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Application tracking</strong>Searchable application table and status management.</figcaption>
+        </figure>
+        <figure>
+          <a href="../assets/projects/gallery/careerlens-email-review.webp" aria-label="View full-size screenshot: Recruitment email review"><img src="../assets/projects/gallery/careerlens-email-review.webp" alt="Ambiguous matches show review evidence before application updates." width="1148" height="1445" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Recruitment email review</strong>Ambiguous matches show review evidence before application updates.</figcaption>
+        </figure>
+        <figure>
+          <a href="../assets/projects/gallery/careerlens-analytics.webp" aria-label="View full-size screenshot: Analytics"><img src="../assets/projects/gallery/careerlens-analytics.webp" alt="Historical application outcomes and submission counts." width="1440" height="1300" loading="lazy" decoding="async"></a>
+          <figcaption><strong>Analytics</strong>Historical application outcomes and submission counts.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="case-section" aria-labelledby="sources-title">
+      <h2 id="sources-title">Documentation and sources</h2>
+      <ul class="case-sources">
+        <li><a href="https://github.com/yoyo-yeung/career-lens">Repository documentation <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/yoyo-yeung/career-lens/blob/main/docs/architecture.md">Architecture <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/yoyo-yeung/career-lens/blob/main/docs/job-extraction.md">Job extraction <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/yoyo-yeung/career-lens/blob/main/docs/email-classification.md">Email classification <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/yoyo-yeung/career-lens/blob/main/README.md#release-validation">Release validation <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><span>© Yoyo Yeung</span><a href="../index.html#projects">Explore other projects <span aria-hidden="true">→</span></a></div></footer>
+</body>
+</html>

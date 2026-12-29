@@ -8,9 +8,10 @@ Run `python3 -m http.server 8000` in the repository root and open http://localho
 
 ## Editing
 
-- `index.html` contains all profile, project, research, skills and contact information.
+- `index.html` contains profile, featured project summaries, research, skills and contact information.
 - `css/main.css` contains layout, responsive rules and theme colors.
 - `js/main.js` manages the optional light/dark theme preference.
-- `assets/projects/` contains optimized screenshots of the actual featured applications, showing demonstration data.
+- `projects/` contains the four engineering case studies and their source links.
+- `assets/projects/gallery/` contains full-resolution, lossless WebP screenshots from the project repositories, showing demonstration data.
 
 No build or dependency installation is necessary. GitHub Pages can serve the repository root directly.
