@@ -2,7 +2,7 @@
 
 Static professional portfolio for Yoyo Yeung, a backend-focused software engineer with experience in API development, database-driven applications, cloud infrastructure and production AI features, and an MPhil in Computer Science and Engineering from HKUST.
 
-The portfolio includes professional experience, technical skills, three application showcases (QueryBench, CareerLens and DayPilot), and an AutoBoost research showcase. Each project has a separate engineering case study with original documentation links and screenshots or research evidence.
+The portfolio includes professional experience, technical skills, three application showcases (QueryBench, CareerLens and DayPilot), and an AutoBoost research showcase. Each project has a detail page with original documentation links and screenshots or research evidence.
 
 **Production target:** https://yoyo-yeung.github.io/
 
@@ -23,7 +23,7 @@ The server is only a local preview tool; GitHub Pages serves the production file
 ## File structure
 
 - `index.html` contains the homepage, profile information, project summaries, research, skills and contact links.
-- `projects/` contains individual engineering case studies and source links.
+- `projects/` contains project detail pages and source links.
 - `css/main.css` contains shared layout, responsive styles and light/dark theme colours.
 - `js/main.js` manages the optional theme preference.
 - `assets/projects/gallery/` contains original full-resolution screenshots converted to lossless WebP.
@@ -34,8 +34,8 @@ The server is only a local preview tool; GitHub Pages serves the production file
 ## Add or update a project
 
 1. Review the project's current repository documentation. Confirm project features, technology, demo URL, source URL and any documented validation results.
-2. Add or update its project card in the Projects section of `index.html`. Keep the description concise and include its engineering highlights, technology list, demo/source links and case study link.
-3. Create a static case study in `projects/` using an existing page as a reference. Include the problem, solution, architecture, challenges, design trade-offs, documented outcomes and source links.
+2. Add or update its project card in the Projects section of `index.html`. Keep the description concise and include its engineering highlights, technology list, demo/source links and screenshots/details link.
+3. Create a static project detail page in `projects/` using an existing page as a reference. Include a concise description, screenshots or verified research evidence, and source links.
 4. Copy original project screenshots into `assets/projects/gallery/`. Lossless WebP preserves screenshots without large PNG files. For homepage previews, create smaller WebP versions in `assets/projects/thumbnails/` and provide accurate `srcset`, `sizes`, dimensions and alternative text.
 5. Update the new page's descriptive title, meta description, canonical URL, Open Graph and Twitter metadata, and add its canonical URL to `sitemap.xml`.
 6. Preview on desktop and mobile, check links and screenshot loading, and verify both themes.
@@ -69,7 +69,7 @@ Once the repository owner authorises publication:
 1. Review the final local changes and commit them on the existing `master` branch (or review them on a pull request).
 2. Push or merge the approved commit into `master`. The existing Pages publishing source will trigger deployment.
 3. In the repository's **Settings → Pages**, confirm the source remains `master` and `/(root)`. Check the GitHub Pages deployment result in **Actions**.
-4. Open https://yoyo-yeung.github.io/ after deployment and confirm the new homepage, all four case study pages, styles, screenshots, favicon, social preview image, `robots.txt` and `sitemap.xml` load.
+4. Open https://yoyo-yeung.github.io/ after deployment and confirm the new homepage, all four project detail pages, styles, screenshots, favicon, social preview image, `robots.txt` and `sitemap.xml` load.
 5. Confirm the project demos still load at `/career-lens/`, `/chat-calender/` and `/query-bench/`. These are independently deployed project sites. Keep these paths reserved in the portfolio repository.
 
 The portfolio uses no root-scoped service worker or route rewriting. The root robots file allows all project paths. See [GitHub Pages publishing source documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
@@ -98,7 +98,7 @@ The portfolio uses no root-scoped service worker or route rewriting. The root ro
 | LinkedIn | Supplied public profile URL retained. Automated HTTP request returned 999; profile content could not be independently checked. |
 | Thesis DOI | DOI metadata confirmed the title, author and HKUST Library publisher. The DOI redirected to HKUST's institutional repository, but the landing-page request timed out after redirect. The university defence record returned HTTP 200. |
 
-The project case studies describe the functionality and dated validation results recorded in the actual repositories. The live checks above are limited smoke tests; the full application test suites, optional AI providers, browser extension and AutoBoost experiments were not rerun as part of this portfolio review.
+The project showcase descriptions are based on the actual repository documentation. The live checks above are limited smoke tests; the full application test suites, optional AI providers, browser extension and AutoBoost experiments were not rerun as part of this portfolio review.
 
 ### Deployment status
 

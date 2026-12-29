@@ -217,7 +217,7 @@ h3 { font-size: 1.55rem; margin-bottom: 12px; font-weight: 700; }
 .project-highlights li::marker { color: var(--accent); }
 .card-links { gap: 8px; align-items: center; }
 .card-links .button { padding: 8px 10px; min-height: 44px; font-size: .82rem; gap: 5px; }
-.card-links .case-link { display: flex; align-items: center; gap: 6px; flex-basis: 100%; min-height: 44px; padding: 2px 0 0; font-weight: 650; }
+.card-links .detail-link { display: flex; align-items: center; gap: 6px; flex-basis: 100%; min-height: 44px; padding: 2px 0 0; font-weight: 650; }
 .research-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .research-flow { margin: 0; padding: 20px; background: var(--surface-muted); border-radius: 8px; align-self: center; }
 .research-flow ol { padding: 0; margin: 0; list-style: none; }
@@ -237,12 +237,6 @@ h3 { font-size: 1.55rem; margin-bottom: 12px; font-weight: 700; }
 .case-hero .back-link { display: inline-flex; gap: 6px; align-items: center; margin-bottom: 26px; font-size: .9rem; font-weight: 650; }
 .case-section { padding: 34px 0; border-top: 1px solid var(--line); }
 .case-section h2 { margin-bottom: 20px; font-size: clamp(1.55rem, 3vw, 2rem); }
-.case-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-.case-block { min-width: 0; padding: 22px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
-.case-block h3 { font-size: 1.16rem; margin-bottom: 10px; }
-.case-block p { font-size: .94rem; }
-.case-block p + p { margin-top: 10px; }
-.case-block .text-link { margin-top: 12px; }
 .case-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
 .case-gallery figure { min-width: 0; margin: 0; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); overflow: hidden; }
 .case-gallery figure > a { display: block; background: var(--surface-muted); padding: 12px; }
@@ -256,8 +250,7 @@ h3 { font-size: 1.55rem; margin-bottom: 12px; font-weight: 700; }
 .case-sources a { text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
 @media (max-width: 650px) {
   .case-hero { padding-top: 30px; }
-  .case-grid, .case-gallery { grid-template-columns: 1fr; }
-  .case-block { padding: 18px; }
+  .case-gallery { grid-template-columns: 1fr; }
 }
 .case-table-wrap { margin: 20px 0; }
 .case-table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: .88rem; background: var(--surface); }

@@ -56,18 +56,6 @@
       <ul class="tags" aria-label="Project technologies"><li>Java</li><li>EvoSuite</li><li>Mutation testing</li><li>Automated test generation</li><li>Podman</li></ul>
       <div class="hero-actions"><a class="button primary" href="https://doi.org/10.14711/thesis-991013340354403412">Read Research <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://github.com/yoyo-yeung/AutoBoost">View Source <span aria-hidden="true">↗</span></a></div>
     </section>
-    <section class="case-section" aria-labelledby="case-study-title">
-      <h2 id="case-study-title">Engineering case study</h2>
-      <div class="case-grid">
-        <section class="case-block"><h3>Problem</h3><p>Automated test generation tools such as EvoSuite can leave gaps in test suites, particularly when rare inputs or unlikely execution paths are difficult to discover. Existing failing tests and debugging insights provide additional information that can help target those gaps.</p></section>
-        <section class="case-block"><h3>Solution</h3><p>AutoBoost uses existing failing tests to generate complementary cases. It aims to increase the variety of tests and detect faults that conventional automated test generation may miss, including rare and unlikely cases.</p></section>
-        <section class="case-block"><h3>Technical architecture</h3><p>The repository describes a Java-based testing workflow that takes failing tests as input, generates additional cases and evaluates complementary mutant kills alongside EvoSuite. The documented experiment environment uses OpenJDK 8 and Podman.</p></section>
-        <section class="case-block"><h3>Engineering challenges</h3><p>The evaluation must distinguish additional fault-detection ability from redundant tests. Mutation testing compares whether different suites detect small injected program faults, allowing analysis of unique, rare and unlikely mutant kills.</p></section>
-        <section class="case-block"><h3>Design decisions and trade-offs</h3><p>AutoBoost complements existing automated generators while using information from failing tests and the debugging process. Its effectiveness is therefore tied to available debugging insights and the evaluated subjects. The mutation analysis provides a repeatable evaluation signal for test-suite effectiveness.</p></section>
-        <section class="case-block"><h3>Documented outcome</h3><p>The public repository reports complementary-kill percentages and EvoSuite coverage gaps for ten Java projects. Examples include Lang, JacksonXml and JacksonCore. The reported results show complementary mutant kills across the evaluated projects. The repository tables provide project-level values rather than a single overall improvement claim.</p></section>
-      </div>
-    </section>
-
     <section class="case-section" aria-labelledby="workflow-title">
       <h2 id="workflow-title">Research workflow</h2>
       <figure class="research-flow">

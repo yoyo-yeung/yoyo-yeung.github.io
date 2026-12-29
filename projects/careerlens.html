@@ -56,18 +56,6 @@
       <ul class="tags" aria-label="Project technologies"><li>React</li><li>TypeScript</li><li>Vite</li><li>Dexie / IndexedDB</li><li>Zod</li><li>Zustand</li><li>Manifest V3</li></ul>
       <div class="hero-actions"><a class="button primary" href="https://yoyo-yeung.github.io/career-lens/">View Project <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://github.com/yoyo-yeung/career-lens">View Source <span aria-hidden="true">↗</span></a></div>
     </section>
-    <section class="case-section" aria-labelledby="case-study-title">
-      <h2 id="case-study-title">Engineering case study</h2>
-      <div class="case-grid">
-        <section class="case-block"><h3>Problem</h3><p>Job seekers need to preserve vacancy information, track changing application statuses and connect recruitment messages to the correct applications without depending on a hosted service.</p></section>
-        <section class="case-block"><h3>Solution</h3><p>CareerLens combines manual and structured job capture, a browser extension, application tracking, email review and analytics. Capture supports pasted text or HTML and JobPosting JSON-LD, with independent optional AI extraction and summarisation.</p></section>
-        <section class="case-block"><h3>Technical architecture</h3><p>A React and TypeScript interface calls domain services with Zod validation. A repository interface isolates Dexie and IndexedDB persistence. The Manifest V3 extension reads the active tab after an explicit action and transfers validated data through clipboard or JSON. CSV and versioned JSON support portable records.</p></section>
-        <section class="case-block"><h3>Engineering challenges</h3><p>Cross-origin restrictions make arbitrary vacancy fetching unreliable from a static site. The extension and pasted-content workflow address capture. Similar company or role names and out-of-order recruitment emails require ranked matches, evidence, explicit confirmation and chronology guards.</p></section>
-        <section class="case-block"><h3>Design decisions and trade-offs</h3><p>Core workflows run locally and require no account or credentials. Optional OpenRouter job processing uses consent and an in-memory key with local fallbacks. Email classification stays local. Transactional status history, duplicate review and backup import protect consistency, while browser storage limits require portable backups.</p></section>
-        <section class="case-block"><h3>Documented outcome</h3><p>The repository&#x27;s 29 December 2026 release validation records 77 unit/repository tests, 24 production browser tests and 7 browser extension tests passing. The extension checks included actual unpacked Chromium capture. Screenshots show the built application with fictional demonstration records.</p></section>
-      </div>
-    </section>
-
     <section class="case-section" aria-labelledby="screenshots-title">
       <h2 id="screenshots-title">Project screenshots</h2>
       <p>Original application screenshots from the repository documentation, showing demonstration data. Select an image to view its full resolution.</p>
